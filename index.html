@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+
+</head>
+<body>
+
+<nav>
+    <a href="#" onclick="showPage('home')">Home</a>
+    <a href="#" onclick="showPage('about')">About Me</a>
+    <a href="#" onclick="showPage('education')">Education</a>
+    <a href="#" onclick="showPage('gallery')">Gallery</a>
+    <a href="#" onclick="showPage('contact')">Contact Me</a>
+</nav>
+
+<div id="home" class="page">
+
+    <div class="container">
+
+        <!-- Profile Section -->
+        <div class="home-hero">
+
+            <img src="image/image_3.png"
+                 class="home-photo"
+                 alt="My Profile">
+
+            <div class="home-intro">
+
+                <h1>Hello, I'm Naufal!</h1>
+
+                <p>
+                    Welcome to my personal website, a place where I share my journey, experiences, achievements, and the things that define who I am. This website is designed to give a closer look at my background, educational journey, skills, interests, and personal development. Feel free to explore the different sections of my website, discover more about my journey, and get to know me better. Thank you for visiting, and I hope you enjoy exploring my personal space!
+                </p>
+
+                <button onclick="showPage('about')">
+                    More About Me
+                </button>
+
+            </div>
+
+        </div>
+
+        <h2 style="text-align: center ; font-family: tahoma; font-size: 28px; background-color: white;">MY MUSIC</h2>
+
+        <div class="music-box">
+
+            <div class="music-info">
+
+            </div>
+
+            <iframe
+                data-testid="embed-iframe"
+                style="border-radius:12px"
+                src="https://open.spotify.com/embed/track/2LlOeW5rVcvl3QcPNPcDus?utm_source=generator&si=72ebc4c70f304f84"
+                width="100%"
+                height="352"
+                frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy">
+            </iframe>
+
+        </div>
+
+        <h2 style="text-align: center ; font-family: tahoma; font-size: 28px; background-color: white;">RECENT UPDATES</h2>
+
+        <div class="update">
+
+            <h3>Welcome to My Personal Website</h3>
+
+            <small>12 December 2026</small>
+
+            <p>
+                My personal website is now available!
+                Explore the different sections to learn more about me.
+            </p>
+
+        </div>
+
+        <div class="update">
+
+            <h3>My Education Journey</h3>
+
+            <small>12 December 2026</small>
+
+            <p>
+                Currently pursuing my Diploma in Information
+                Management at UiTM Machang.
+            </p>
+
+        </div>
+
+        <div class="update">
+
+            <h3>My Personal Gallery</h3>
+
+            <small>12 December 2026</small>
+
+            <p>
+                Check out some of my favourite pictures
+                and memorable moments in the Gallery section.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div id="about" class="page" style="display:none;">
+
+    <div class="container">
+
+        <h1 style=" color: #080D12; text-align: center;">ABOUT ME</h1>
+
+        <img src="image/image_4.jpg" 
+             class="profile"
+             alt="My Profile Picture">
+
+        <img src="image/image_7.jpg"
+             class="profile"
+             alt="My Profile Picture">
+
+        <img src="image/image_8.jpg"
+             class="profile"
+             alt="My Profile Picture">
+
+        <p style=" color: #080D12; text-align: center;">
+            Hello! My name is Naufal.
+            <br>I am a student pursuing a Diploma in Information
+            Management at Universiti Teknologi MARA (UiTM), Machang.
+            I am interested in learning new things, exploring technology
+            and gaining new experiences. I also enjoy spending time
+            with my friends and family.
+            This website is created to introduce myself,
+            share my educational background and showcase
+            some of my favourite memories.
+            <br>Throughout my educational journey, I have gained valuable knowledge and experiences that have helped me develop my communication, teamwork, problem-solving, and technical skills. I enjoy challenging myself, discovering new ideas, and learning through both academic activities and real-world experiences.I believe that personal growth comes from being willing to learn, adapting to new challenges, and never giving up on opportunities to improve. I always strive to become a better version of myself while working towards my personal and professional goals.
+        </p>
+
+    </div>
+
+</div>
+
+<div id="education" class="page" style="display:none;">
+
+    <div class="container">
+
+        <h1 style=" color: #080D12; text-align: center;">MY EDUCATION</h1>
+
+        <table>
+
+            <tr>
+                <th>No.</th>
+                <th>Year</th>
+                <th>Institution</th>
+                <th>Qualification</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>2013 - 2018</td>
+                <td>SK Seri Chempaka</td>
+                <td>UPSR</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>2019 - 2023</td>
+                <td>SMK Tanjong Mas</td>
+                <td>SPM</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>2024 - Present</td>
+                <td>UiTM Machang</td>
+                <td>Diploma in Information Management</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Soon</td>
+                <td>UiTM ?</td>
+                <td>Bachelor in ?</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+<div id="gallery" class="page" style="display:none;">
+
+    <div class="container">
+
+        <h1 style=" color: #080D12; text-align: center;">MY GALLERY</h1>
+
+        <div class="gallery">
+
+            <img src="image/image_5.jpg" alt="Picture 1">
+
+            <img src="image/image_6.jpg" alt="Picture 2">
+
+            <img src="image/image_9.jpg" alt="Picture 3">
+
+            <img src="image/image_1.png" alt="Picture 4">
+
+            <img src="image/image_4.jpg" alt="Profile 5">
+
+            <img src="image/image_7.jpg" alt="Profile 6">
+
+            <img src="image/image_8.jpg" alt="Profile 7">
+
+            <img src="image/image_11.jpg" alt="Profile 8">
+
+        </div>
+
+    </div>
+
+</div>
+
+<div id="contact" class="page" style="display:none;">
+
+    <div class="container">
+
+        <h1 style=" color: #080D12; text-align: left;">Contact Me</h1>
+
+        <div class="contact-box">
+
+            <img src="image/image_10.webp" width=" 80px" align="left">
+            <h2>TikTok</h2>
+
+            <p>
+                <a href="https://www.tiktok.com/@nopalbahenol.y?_r=1&_t=ZS-9C9591mdPcq"
+                   target="_blank">
+                   @nopalbahenol.y
+                </a>
+            </p>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <img src="image/ig_1.webp" width=" 75px" align="left">
+            <h2>Instagram</h2>
+
+            <p>
+                <a href="https://www.instagram.com/nauflbkhrii?gwpx=Mnd6a25ucm9jZm83"
+                   target="_blank">
+                   @nauflbkhrii
+                </a>
+            </p>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <img src="image/email_1.webp" width=" 75px" align="left">
+            <h2>Email</h2>
+
+            <p>
+                <a href="mailto:youremail@gmail.com">
+                   naufalbakhri73@gmail.com
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+
+    <p>&copy; 2026 Naufal. All Rights Reserved.</p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function showPage(pageName) {
+
+    let pages = document.getElementsByClassName("page");
+
+    for (let i = 0; i < pages.length; i++) {
+
+        pages[i].style.display = "none";
+
+    }
+
+    document.getElementById(pageName).style.display = "block";
+
+    window.scrollTo(0, 0);
+
+}
+
+</script>
+
+</body>
+</html>
